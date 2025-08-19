@@ -1,0 +1,3 @@
+*.o
+*.swp
+/carbon_toolchain-*
